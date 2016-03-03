@@ -1,1 +1,1 @@
-Welcome to the gorails wiki!
+Bem vindo a Wiki do GORAILS!!!
